@@ -1,0 +1,51 @@
+.item-scroller {
+  width: 100%;
+  height: 4vh;
+  min-height: 36px;
+  background-color: #fde2f0 !important; /* Full-width uniform pink background */
+  border-top: 1px solid #d48bb2 !important;
+  border-bottom: 1px solid #d48bb2 !important;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Forces ALL child divs and spans inside .item-scroller to have zero background or border */
+.item-scroller * {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  opacity: 1 !important;
+}
+
+.item-scroller__track {
+  display: flex;
+  width: max-content;
+  animation: infinite-scroll 20s linear infinite;
+}
+
+.item-scroller:hover .item-scroller__track {
+  animation-play-state: paused;
+}
+
+.item-scroller__group {
+  display: flex;
+  align-items: center;
+}
+
+.item-scroller__word {
+  font-family: 'Cormorant Garamond', 'Lora', serif;
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  padding: 0 1.25rem;
+}
+
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,86 @@
+.hero-section{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 40vh;
+    justify-content: center;
+}
+
+.hero-section__image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+    object-fit: cover;
+    opacity: 0.8;
+
+}
+
+.hero-section__image-img{
+    height: 20%;
+    
+}
+
+.hero-section__text{
+    height: 100%;
+    width: 50%;
+}
+
+.hero-section__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.hero-section__content-title{
+   font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 400; /* Matches the thin, delicate strokes in your image */
+  font-size: 2rem;
+  color: #1a1a1a;
+}
+
+.hero-section__content-subtitle {
+  font-family: 'Libre Baskerville', serif;
+  font-weight: 300;
+  font-size: 2.5rem;
+  color: #111111;
+  letter-spacing: -0.01em;
+}
+
+.hero-section__content-description{
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.05rem;
+  color: #1f1f1f;
+  text-align: center;
+  margin-top: 10px;
+  max-width: 400px;
+}
+
+.hero-section__content-button {
+  padding: 8px 30px;
+  margin-top: 20px;
+  font-size: medium;
+  font-family: 'Cormorant Garamond', serif !important;
+  background-color: #fcc0e1; /* Pastel pink fill by default */
+  color: #1a1a1a;
+  border: 2px solid #fcc0e1;
+  border-radius: 15px;
+  cursor: pointer; /* Shows the hand pointer on hover */
+  transition: all 0.3s ease; /* Smoothly animates color, border, and lift */
+}
+
+.hero-section__content-button:hover {
+  background-color: transparent; /* Transparent background on hover */
+  border-color: lightgray; /* Light gray border on hover */
+  color: #1a1a1a;
+  transform: translateY(-2px); /* Subtle upward lift */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}

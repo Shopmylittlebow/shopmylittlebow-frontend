@@ -1,0 +1,31 @@
+.awning-wrapper {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.awning-top-trim {
+  width: 100%;
+  background-color: #ffd3ea;
+  border-bottom: 1px solid #d48bb2;
+}
+.awning-stripes {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: calc(100% - 6px);
+}
+
+.awning-stripe {
+  flex: 1;
+  height: 100%;
+  background-color: #fcc0e1;
+  border-radius: 0 0 800px 999px;
+}
+
+.awning-stripe:nth-child(even) {
+  background-color: #fed2ea;
+}
+

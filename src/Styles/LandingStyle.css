@@ -1,0 +1,44 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 35px;
+    background-color: #FFC2DF;
+    font-family: 'Neucha', cursive !important;
+    font-size: 10px;
+    color: #AF5CA0;
+}
+.header__com h1{
+    background-color: #FFC2DF;
+    font-weight: 300;
+}
+.header__admin{
+    background-color: #FFC2DF;
+}
+.header__admin-button {
+  padding: 15% 40%;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  background-color: #F775C2;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.header__admin-button:hover {
+  background-color: #e056a8; /* Slightly deeper pink on hover */
+  transform: translateY(-2px); /* Subtle lift */
+  box-shadow: 0 4px 12px rgba(247, 117, 194, 0.4); /* Soft pink glow */
+}
+
+.header__admin-button:active {
+  transform: translateY(0); /* Presses back down when clicked */
+}
+
+.header__logo-image{
+    width: 40px;
+    height: 30px;
+}
+
