@@ -1,0 +1,138 @@
+/* Main product section */
+
+.landing-body {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px 5% 65px;
+    font-family: 'Times New Roman', serif;
+    color: #111111;
+}
+
+
+/* Section heading */
+
+.landing-body-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.landing-body-heading p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0 0 4px;
+}
+
+.landing-body-heading h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+/* Product grid */
+
+.landing-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* Individual product card */
+
+.landing-product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* Product image */
+
+.landing-product-image {
+    width: 70%;
+    max-width: 240px;
+    aspect-ratio: 1 / 1.06;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.landing-product-image:hover {
+    transform: scale(1.05);
+}
+
+
+/* Product title */
+
+.landing-product-card h3 {
+    font-size: 24px;
+    font-weight: 400;
+    margin: 28px 0 8px;
+}
+
+
+/* Product description */
+
+.landing-product-card p {
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 230px;
+    margin: 0;
+}
+
+
+/* Tablet responsive design */
+
+@media (max-width: 900px) {
+
+    .landing-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 20px;
+    }
+
+    .landing-product-image {
+        width: 75%;
+    }
+
+}
+
+
+/* Mobile responsive design */
+
+@media (max-width: 480px) {
+
+    .landing-body {
+        padding: 24px 4% 40px;
+    }
+
+    .landing-body-heading {
+        margin-bottom: 30px;
+    }
+
+    .landing-body-heading h2 {
+        font-size: 28px;
+    }
+
+    .landing-product-grid {
+        gap: 30px 15px;
+    }
+
+    .landing-product-image {
+        width: 90%;
+        border-radius: 8px;
+    }
+
+    .landing-product-card h3 {
+        font-size: 18px;
+        margin-top: 15px;
+    }
+
+    .landing-product-card p {
+        font-size: 13px;
+    }
+
+}

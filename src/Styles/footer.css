@@ -1,0 +1,105 @@
+/* Main footer container */
+
+.landing-footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #fbd2e5;
+    border-top: 1px solid #d9a7bc;
+    padding: 35px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    font-family: 'Times New Roman', serif;
+    color: #111111;
+}
+
+.landing-footer * {
+    background-color: transparent;
+}
+
+
+/* Contact section */
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-contact p {
+    font-size: 16px;
+    margin: 0;
+    text-align: left;
+}
+
+
+/* Email link */
+
+.footer-contact a {
+    color: #111111;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+    color: #c94b91;
+    text-decoration: underline;
+}
+
+
+/* About the company section */
+
+.footer-about h2 {
+    font-size: 26px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+.footer-about p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    margin: 0;
+}
+
+
+/* Tablet responsive design */
+
+@media (max-width: 900px) {
+
+    .landing-footer {
+        padding: 30px 5%;
+        gap: 30px;
+    }
+
+}
+
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    .landing-footer {
+        grid-template-columns: 1fr;
+        padding: 25px 6%;
+        gap: 30px;
+    }
+
+    .footer-contact {
+        gap: 12px;
+    }
+
+    .footer-about h2 {
+        font-size: 22px;
+        text-align: left;
+    }
+
+    .footer-contact p,
+    .footer-about p {
+        font-size: 14px;
+    }
+
+}

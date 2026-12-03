@@ -3,7 +3,7 @@
 *{
     padding: 0;
     margin: 0;
-    background-color: #f7e8ea;
+    /* background-color: #f7e8ea;  */  /*removing it looks good*/
 }
 body{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
